@@ -14,34 +14,6 @@ public class ProdutoService extends GenericService<Produto, String> implements I
 		super(dao);
 	}
 
-	@Override
-	public Boolean cadastrar(Produto entity) throws TipoChaveNaoEncontradaException, DAOException {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
-	@Override
-	public void excluir(String valor) throws DAOException {
-		// TODO Auto-generated method stub
-		
-	}
-
-	@Override
-	public void alterar(Produto entity) throws TipoChaveNaoEncontradaException, DAOException {
-		// TODO Auto-generated method stub
-		
-	}
-
-	@Override
-	public Produto consultar(String valor) throws DAOException {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
-	@Override
-	public Collection<Produto> buscarTodos() throws DAOException {
-		// TODO Auto-generated method stub
-		return null;
-	}
+	
 
 }
